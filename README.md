@@ -11,6 +11,30 @@
 
 ---
 
+> **Project overview (EN):** Responsive product website presenting PlaniCash features, subscription plans, contact options and support information.
+
+## Problema y objetivos
+
+PlaniCash es un proyecto académico colaborativo orientado a centralizar la gestión de las finanzas personales, facilitar el seguimiento de ingresos y gastos y apoyar la planificación mediante presupuestos. Este repositorio documenta el componente **Web Landing Page** del producto.
+
+## Ecosistema PlaniCash
+
+| Componente | Tecnologías |
+| --- | --- |
+| [Backend API](https://github.com/IngElmer10/planicash-api) | NestJS, TypeORM, PostgreSQL, Stripe |
+| [Mobile App](https://github.com/IngElmer10/planicash-mobile) | Flutter, Dart, Provider |
+| **Web Landing Page (este repositorio)** | Angular, TypeScript, SCSS |
+
+```mermaid
+flowchart LR
+    M[Mobile - Flutter] -->|REST API| A[Backend - NestJS]
+    W[Website - Angular] -->|Contact form| A
+    A --> D[(PostgreSQL)]
+    A --> S[Stripe]
+```
+
+Arquitectura lógica del producto según la documentación de sus componentes. Proyecto desarrollado por el equipo de SW2.
+
 ## 📋 Descripción
 
 Landing page oficial de **PlaniCash**, la aplicación de gestión financiera personal. Incluye información sobre las características de la app, planes de suscripción, y formulario de contacto.
