@@ -44,8 +44,8 @@ Landing page oficial de **PlaniCash**, la aplicación de gestión financiera per
 
 1. **Clonar el repositorio**
 ```bash
-git clone https://github.com/IngElmer10/PlaniCash-SitioWeb.git
-cd SW2-Grupal-SitioWeb-main
+git clone https://github.com/IngElmer10/planicash-web.git
+cd planicash-web
 ```
 
 2. **Instalar dependencias**
